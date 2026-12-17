@@ -62,7 +62,7 @@ git clone https://github.com/DzakyMuhammmadZidane/Codingcamp-14-Desember-Dzaky.g
 
 ### Atau Akses Langsung
 
-Kunjungi: [GitHub Pages URL akan tersedia setelah deploy]
+Kunjungi: [https://dzakymuhammmadzidane.github.io/Codingcamp-14-Desember-Dzaky/](https://dzakymuhammmadzidane.github.io/Codingcamp-14-Desember-Dzaky/)
 
 ## 📖 Panduan Penggunaan
 
