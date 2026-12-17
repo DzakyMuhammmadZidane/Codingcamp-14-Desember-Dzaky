@@ -1,0 +1,22 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary Files
+*.tmp
+*.log
+*~
+
+# Node modules (if any in future)
+node_modules/
+
+# Build outputs (if any in future)
+dist/
+build/
